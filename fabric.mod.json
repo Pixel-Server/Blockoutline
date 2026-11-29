@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "blockoutline",
+  "version": "1.0.0",
+  "name": "Block Outline",
+  "description": "Customizable block outline and overlay with a /blockoutline menu.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.blockoutline.BlockOutlineMod"] },
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "minecraft": "~1.21.11",
+    "fabric-api": "*"
+  }
+}
